@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="56" fill="#FAF7F2"/>
+  <circle cx="128" cy="128" r="98" fill="#F4E8D4"/>
+  <!-- Wooden coaster -->
+  <ellipse cx="128" cy="206" rx="54" ry="9" fill="#C9A276"/>
+  <!-- Footed cafe glass -->
+  <ellipse cx="128" cy="201" rx="34" ry="6" fill="#FFFFFF" stroke="#594437" stroke-width="5"/>
+  <path d="M114 176 L110 200 L146 200 L142 176 Z" fill="#FFFFFF" stroke="#594437" stroke-width="5"/>
+  <path d="M84 68 L172 68 L155 176 Q128 184 101 176 Z" fill="#B99A80" stroke="#594437" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Yogurt swirl -->
+  <path d="M90 104 Q126 120 166 102 L163 122 Q126 138 93 122 Z" fill="#FFFFFF" opacity="0.88"/>
+  <!-- Biscoff topping -->
+  <rect x="136" y="42" width="32" height="18" rx="4" transform="rotate(24 152 51)" fill="#C47939" stroke="#594437" stroke-width="4"/>
+  <circle cx="110" cy="64" r="10" fill="#F5D68A" stroke="#594437" stroke-width="4"/>
+</svg>

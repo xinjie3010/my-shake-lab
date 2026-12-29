@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-cafe: #FAF7F2;
+    --bg-card: #FFFFFF;
+    --accent-vanilla: #F4E8D4;
+    --accent-latte: #B99A80;
+    --accent-coffee: #594437;
+    --accent-strawberry: #E9BCC8;
+    --accent-matcha: #B9C7A5;
+    --accent-blueberry: #D7C8E8;
+    --accent-mango: #F5D68A;
+    --text-primary: #332D29;
+    --text-secondary: #827870;
+    --border-subtle: #EAE3DB;
+  }
+
+  html {
+    background-color: #FAF7F2;
+    color: #332D29;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #332D29;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    min-height: 100dvh;
+  }
+}
+
+/* Custom subtle café scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DDD3C7;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B99A80;
+}
+
+/* Subtle glass shimmer & animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-cafe-in {
+  animation: fadeSlideUp 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
